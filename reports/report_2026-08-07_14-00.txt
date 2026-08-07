@@ -1,0 +1,11 @@
+==================================================
+IPv4:               192.168.1.69
+Logged users:       mabdulatiff
+Hostname:           mabdulatiff-MS-7B84
+Time:               2026-08-07 14:00:01.430612
+Operating system:   ('Linux', '6.8.0-136-generic') 
+Kernel:             #136-Ubuntu SMP PREEMPT_DYNAMIC Wed Jul  1 21:53:05 UTC 2026
+CPU usage:          2.8% 
+Memory usage:       21.3% (5 / 27 GB) 
+Disk usage:         72.5% (629 / 914 GB) 
+==================================================
