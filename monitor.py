@@ -4,7 +4,7 @@ from time import sleep
 
 print(50 * "=")
 print(modules.get_ipv4())
-print(modules.get_logged_acc())
+print(modules.get_logged_users())
 print(modules.get_host_name())
 print(modules.get_times())
 print(modules.get_OS())

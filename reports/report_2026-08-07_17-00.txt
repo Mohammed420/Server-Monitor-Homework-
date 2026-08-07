@@ -1,0 +1,12 @@
+==================================================
+Interface : tailscale0
+IP Address: 100.127.133.28
+Netmask   : 255.255.255.255
+Hostname:           mabdulatiff-MS-7B84
+Time:               2026-08-07 17:00:01.780500
+Operating system:   ('Linux', '6.8.0-136-generic') 
+Kernel:             #136-Ubuntu SMP PREEMPT_DYNAMIC Wed Jul  1 21:53:05 UTC 2026
+CPU usage:          2.3% 
+Memory usage:       22.9% (5 / 27 GB) 
+Disk usage:         72.5% (629 / 914 GB) 
+==================================================
