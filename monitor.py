@@ -9,5 +9,6 @@ print(modules.get_host_name())
 print(modules.get_times())
 print(modules.get_OS())
 print(modules.get_resources())
+print(modules.get_temps())
 print(50 * "=")
 

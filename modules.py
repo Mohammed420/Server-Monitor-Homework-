@@ -4,6 +4,7 @@ import datetime
 import psutil
 import os
 
+
 # Information needed: Hostname, Logged users, Date and time, OS
 # Kernel Version, CPU Memory Disk Usage, IPv4, System Uptime
 
@@ -16,7 +17,7 @@ def get_ipv4():
         for addr in addresses:
             if addr.family == socket.AF_INET:
                 if interface is not None:
-                    interfaces = f"""
+                    interfaces = f"""\
 Interface          :{interface}
 IP Address         :{addr.address}
 Netmask            :{addr.netmask}"""
@@ -50,4 +51,15 @@ Memory usage       :{mem.percent}% ({mem.used // (1024**3)} / {mem.total // (102
 Disk usage         :{disk.percent}% ({disk.used // (1024**3)} / {disk.total // (1024**3)} GB) """
     return resources
 
+
+def get_temps():
+    temps = psutil.sensors_temperatures()
+    cpu_temp = temps["amdgpu"][0].current
+    gpu_temp = temps["amdgpu"][0].current
+    nvme_temp = temps["nvme"][0].current
+    
+    return f"""\
+CPU temperature    :{cpu_temp}F
+GPU temperature    :{gpu_temp}
+NVMe temperature   :{nvme_temp}"""
 
