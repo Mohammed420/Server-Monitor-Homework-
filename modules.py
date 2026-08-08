@@ -13,15 +13,16 @@ import os
 
 ## IPv4
 def get_ipv4():
+    interfaces = []
     for interface, addresses in psutil.net_if_addrs().items():
         for addr in addresses:
             if addr.family == socket.AF_INET:
                 if interface is not None:
-                    interfaces = f"""\
+                    interfaces.append(f"""\
 Interface          :{interface}
 IP Address         :{addr.address}
-Netmask            :{addr.netmask}"""
-    return interfaces
+Netmask            :{addr.netmask}""")
+    return "\n".join(interfaces)
     
 def get_logged_users():
     users = psutil.users()
