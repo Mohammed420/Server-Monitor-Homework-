@@ -1,0 +1,22 @@
+==================================================
+Interface          :lo
+IP Address         :127.0.0.1
+Netmask            :255.0.0.0
+Interface          :enp37s0
+IP Address         :192.168.1.69
+Netmask            :255.255.255.0
+Interface          :tailscale0
+IP Address         :100.127.133.28
+Netmask            :255.255.255.255
+Logged Users       :mabdulatiff
+Hostname           :mabdulatiff-MS-7B84
+Time               :2026-08-08 19:00:02.016971
+Operating system   :('Linux', '6.8.0-136-generic') 
+Kernel             :#136-Ubuntu SMP PREEMPT_DYNAMIC Wed Jul  1 21:53:05 UTC 2026
+CPU usage          :2.9% 
+Memory usage       :21.6% (5 / 27 GB) 
+Disk usage         :72.5% (629 / 914 GB) 
+CPU temperature    :35.0F
+GPU temperature    :35.0
+NVMe temperature   :38.85
+==================================================
