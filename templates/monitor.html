@@ -11,17 +11,35 @@
         <h1>Server Monitors</h1>
 
         <h2>System</h2>
-        <p>{{ hostname }}</p>
-        <p>{{ times }}</p>
-        <p>{{ os }}</p>
+        <p> <span id="hostname"></span></p>
+        <p><span id="times"></span></p>
+        <p><span id="os"></span></p>
 
         <h2>Performance</h2>
-        <p>{{ resources }}%</p>
-        <p>{{ tmps }}°C</p>
+        <p><span id="resources">%</p>
+        <p><span id="tmps"></span>°C</p>
 
 
         <h2>Network</h2>
-        <p>{{ ipv4 }}</p>
+        <p><span id="ipv4"></span></p>
     </div>
 </body>
 </html>
+
+<script>
+    async function updateMonitor() {
+        const response = await fetch("/api/monitor");
+        const data = await response.json();
+    
+        document.getElementById("hostname").textContent = data.hostname;
+        document.getElementById("times").textContent = data.times;
+        document.getElementById("os").textContent = data.os;
+        document.getElementById("resources").textContent = data.resources;
+        document.getElementById("tmps").textContent = data.tmps;
+        document.getElementById("ipv4").textContent = data.ipv4;
+    }
+    
+    updateMonitor();
+    
+    setInterval(updateMonitor, 2000);
+    </script>

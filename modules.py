@@ -60,7 +60,7 @@ def get_temps():
     nvme_temp = temps["nvme"][0].current
     
     return f"""\
-CPU temperature    :{cpu_temp}F
-GPU temperature    :{gpu_temp}
-NVMe temperature   :{nvme_temp}"""
+CPU temperature    :{cpu_temp}C°
+GPU temperature    :{gpu_temp}C°
+NVMe temperature   :{nvme_temp}C°"""
 

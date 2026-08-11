@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, jsonify
 import modules
 
 app = Flask(__name__)
@@ -25,15 +25,20 @@ def monitor():
     tmps = modules.get_temps()
 
 
-    return render_template("monitor.html", ipv4 = ipv4, 
-                            logged_users =logged_users,
-                            hostname =hostname, 
-                            times =times, 
-                            os =os, 
-                            resouruces =resouruces, 
-                            tmps =tmps, 
-                        )
+    return render_template("monitor.html")
 
+
+@app.route("/api/monitor")
+def monitor_data():
+    return jsonify({
+        "ipv4": modules.get_ipv4(), 
+        "logged_users": modules.get_logged_users(),
+        "hostname": modules.get_host_name(), 
+        "times": modules.get_times(), 
+        "os": modules.get_OS(),
+        "resources": modules.get_resources(), 
+        "tmps": modules.get_temps(), 
+    })
 
 if __name__ == "__main__":
     app.run()
