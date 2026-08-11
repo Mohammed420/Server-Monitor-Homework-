@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Server Monitor</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+<body>
+
+    <div class="terminal">
+        <h1>Server Monitors</h1>
+
+        <h2>System</h2>
+        <p>{{ hostname }}</p>
+        <p>{{ times }}</p>
+        <p>{{ os }}</p>
+
+        <h2>Performance</h2>
+        <p>{{ resources }}%</p>
+        <p>{{ tmps }}°C</p>
+
+
+        <h2>Network</h2>
+        <p>{{ ipv4 }}</p>
+    </div>
+</body>
+</html>

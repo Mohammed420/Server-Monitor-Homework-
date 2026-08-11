@@ -1,0 +1,35 @@
+.terminal {
+    background: black;
+    color: white;
+    padding: 15px;
+    width: 800px;
+    height: 500px;
+    font-family: monospace;
+    overflow-y: auto;
+}
+.login-page {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+.login-box {
+    width: 300px;
+    text-align: center;
+}
+.login-box h1 {
+    margin-bottom: 20px;
+}
+.login-box input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}

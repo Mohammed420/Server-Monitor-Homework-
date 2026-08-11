@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="login-page">
+
+    <div class="login-box">
+        <h1>Login</h1>
+
+        <form action="/monitor" method="get">
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+</body>
+</html>
+
