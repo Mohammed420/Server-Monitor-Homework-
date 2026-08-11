@@ -1,4 +1,4 @@
-### Descrtion: Python script files that report system health checks.
+## Descrtion: Python script files that report system health checks.
 
 Features: This app reports network interfaces and their ip addresses, Current logged users, Host name, Current time, Operating system, Resources, temperatures of CPU GPU and NVMe.
 
@@ -16,6 +16,11 @@ Used pythonnd and libraries; Flask, platform, socket, datetime, psutil, os.
 4-For timed reporting, In cron "0 * * * * /bin/bash -c '/usr/bin/python3 /path/to/application/monitor.py > /path/to/reports/report_$(date +\%Y-\%m-\%d_\%H-\%M).txt'"
 
 This makes reports the system health every hour then makes a file called report precedded by the current date and time.
+
+## Screenshots
+
+![2.png]
+![1.png]
 
 
 Authored by Mohammed Abdulatiff
