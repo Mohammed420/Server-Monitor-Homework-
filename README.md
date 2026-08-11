@@ -19,8 +19,8 @@ This makes reports the system health every hour then makes a file called report 
 
 ## Screenshots
 
-![2.png]
-![1.png]
+![stdout healthcheck](2.png)
+![Flask dashboard](1.png)
 
 
 Authored by Mohammed Abdulatiff
