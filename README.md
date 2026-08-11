@@ -1,11 +1,22 @@
-### Python script files that report system health checks.
+### Descrtion: Python script files that report system health checks.
 
-In cron "0 * * * * /bin/bash -c '/usr/bin/python3 /home/mabdulatiff/Documents/server-monitor/monitor.py > /home/mabdulatiff/Documents/server-monitor/reports/report_$(date +\%Y-\%m-\%d_\%H-\%M).txt'"
+Features: This app reports network interfaces and their ip addresses, Current logged users, Host name, Current time, Operating system, Resources, temperatures of CPU GPU and NVMe.
 
-This makes reports the system health every hour then makes a file called report precedded by the current date and time
+Used pythonnd and libraries; Flask, platform, socket, datetime, psutil, os.
 
 
-The modules.py folder has function, then monitor.py does the printning
+## Project stuructrure
+├Branch main: this has the file that prints to stdout the system healthcheck
+├Branch Feature\Flask-Dashboard: has the flask web dashboard that reports the system health check
+
+## Instllation:
+1-git clone git@github.com:Mohammed420/Server-Monitor-Homework-.git
+2-python -m venv .venv
+3-Import avobe libraries
+4-For timed reporting, In cron "0 * * * * /bin/bash -c '/usr/bin/python3 /path/to/application/monitor.py > /path/to/reports/report_$(date +\%Y-\%m-\%d_\%H-\%M).txt'"
+
+This makes reports the system health every hour then makes a file called report precedded by the current date and time.
+
 
 Authored by Mohammed Abdulatiff
 
